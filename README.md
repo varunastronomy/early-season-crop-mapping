@@ -34,6 +34,20 @@ The benchmark retrains the Random Forest at each cutoff and selects the leaf-siz
 
 The sample uses seeded groups of neighbouring members in each official ZIP archive to limit download size. The manifest records label counts and usable acquisitions for each region-year. The labels come from the BreizhCrops parcel dataset in Brittany, France. Generalization to Indian farms remains untested.
 
+## Satellite views of the 2018 holdout
+
+The three panels show May 2018 Sentinel-2 true colour, the May model's parcel classifications, and the recorded crop labels. Parcel boundaries come from the French agricultural register. The model classifies existing parcels from a satellite time series through 31 May. The single satellite frame provides visual context.
+
+![Sentinel-2 view and crop classifications for 44 test fields in Brittany](example/large/imagery/may-2018-satellite-view-2.png)
+
+[Site 1 · riverside fields](example/large/imagery/may-2018-satellite-view-1.png) · [Site 2 · mixed farmland](example/large/imagery/may-2018-satellite-view-2.png) · [Scene metadata](example/large/imagery/scenes.json)
+
+At Site 1 the model matched 19 of 54 recorded labels and flagged 52 fields below a score of 0.60. At Site 2 it matched 33 of 44 and flagged 24. The windows were selected for high test-parcel density and geographic separation.
+
+Across all 20,000 fields in the 2018 geographic holdout, the May model was correct on **65.9%**. Using the existing 0.60 score threshold kept **9,061 fields (45.3%)**, with **84.3%** accuracy in that subset. The remaining fields had **50.6%** accuracy. Corn reached **0.897 F1** and barley reached **0.327 F1**. This supports a field-review workflow where analysts use model scores to prioritize checks. An operational crop inventory needs local evaluation and crop-specific acceptance criteria. [Per-crop results](example/large/per_class.csv)
+
+Contains modified Copernicus Sentinel data 2018. Imagery provided through [Earth Search](https://earth-search.aws.element84.com/v1/). Parcel boundaries and crop labels originate in the [French RPG register (IGN)](https://www.data.gouv.fr/datasets/rpg) and are distributed through BreizhCrops.
+
 ## Reproduce the benchmark
 
 Python 3.10 or later. Run the training and inference pipeline on a CPU.

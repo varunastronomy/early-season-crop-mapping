@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "S2A_30TWT_20180507_0_L2A",
+    "scene_date": "2018-05-07",
+    "spacecraft": "sentinel-2a",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30TWT_20180507_0_L2A",
+    "raster_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/T/WT/2018/5/S2A_30TWT_20180507_0_L2A/TCI.tif",
+    "approx_clear_fraction": 0.9326,
+    "centre_lon_lat": [
+      -2.2152872013732785,
+      47.58837704423376
+    ],
+    "fields_selection": "Dense test-parcel windows chosen independently of model performance",
+    "cutoff": "2018-05-31",
+    "fields": 54,
+    "correctly_labelled": 19,
+    "below_0_60": 52,
+    "figure": "may-2018-satellite-view-1.png"
+  },
+  {
+    "scene": "S2A_30UVU_20180520_0_L2A",
+    "scene_date": "2018-05-20",
+    "spacecraft": "sentinel-2a",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30UVU_20180520_0_L2A",
+    "raster_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/U/VU/2018/5/S2A_30UVU_20180520_0_L2A/TCI.tif",
+    "approx_clear_fraction": 0.99679,
+    "centre_lon_lat": [
+      -3.0890576296145573,
+      47.94777952819424
+    ],
+    "fields_selection": "Dense test-parcel windows chosen independently of model performance",
+    "cutoff": "2018-05-31",
+    "fields": 44,
+    "correctly_labelled": 33,
+    "below_0_60": 24,
+    "figure": "may-2018-satellite-view-2.png"
+  }
+]
