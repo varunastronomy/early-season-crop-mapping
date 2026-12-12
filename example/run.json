@@ -1,0 +1,24 @@
+{
+  "dataset": "BreizhCrops Sentinel-2 L1C 2017",
+  "train_regions": [
+    "frh01",
+    "frh02"
+  ],
+  "validation_region": "frh03",
+  "test_region": "frh04",
+  "cutoffs": [
+    3,
+    5,
+    7,
+    9,
+    12
+  ],
+  "epochs": 30,
+  "model_seed": 42,
+  "sample_seed": 42,
+  "parcels_per_region": 250,
+  "versions": {
+    "numpy": "2.4.4",
+    "torch": "2.12.0+cu130"
+  }
+}
