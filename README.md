@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/crop-mapping-cover.webp" width="100%" alt="Concept illustration showing Earth observation imagery from several dates becoming a crop parcel map">
+  <br><sub>AI-generated cover illustration. <a href="#satellite-views-of-the-2018-holdout">View the real Sentinel-2 maps</a>.</sub>
+</p>
+
 # Early-season crop mapping from Sentinel-2
 
 How early can satellite observations identify the crop growing in a field? This project measures classification and coverage at five calendar cutoffs, then applies a saved model to new parcel observations and exports a prediction map with batch quality metrics.
