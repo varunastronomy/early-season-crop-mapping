@@ -1,0 +1,116 @@
+{
+  "source": "https://breizhcrops.s3.eu-central-1.amazonaws.com",
+  "sample_seed": 42,
+  "strata": [
+    {
+      "year": 2017,
+      "region": "frh01",
+      "parcels": 20000,
+      "valid_acquisitions": 640888,
+      "sampled_zip_blocks": 256,
+      "downloaded_zip_range_bytes": 300677634,
+      "class_counts": {
+        "barley": 1453,
+        "corn": 4897,
+        "orchards": 99,
+        "permanent meadows": 3715,
+        "rapeseed": 615,
+        "temporary meadows": 5823,
+        "wheat": 3398
+      }
+    },
+    {
+      "year": 2017,
+      "region": "frh02",
+      "parcels": 20000,
+      "valid_acquisitions": 665786,
+      "sampled_zip_blocks": 287,
+      "downloaded_zip_range_bytes": 336498595,
+      "class_counts": {
+        "barley": 1588,
+        "corn": 5177,
+        "nuts": 2,
+        "orchards": 50,
+        "permanent meadows": 5061,
+        "rapeseed": 356,
+        "temporary meadows": 5600,
+        "wheat": 2166
+      }
+    },
+    {
+      "year": 2017,
+      "region": "frh03",
+      "parcels": 20000,
+      "valid_acquisitions": 698917,
+      "sampled_zip_blocks": 275,
+      "downloaded_zip_range_bytes": 322684416,
+      "class_counts": {
+        "barley": 857,
+        "corn": 5032,
+        "nuts": 1,
+        "orchards": 153,
+        "permanent meadows": 3963,
+        "rapeseed": 420,
+        "sunflower": 1,
+        "temporary meadows": 6344,
+        "wheat": 3229
+      }
+    },
+    {
+      "year": 2017,
+      "region": "frh04",
+      "parcels": 20000,
+      "valid_acquisitions": 603197,
+      "sampled_zip_blocks": 239,
+      "downloaded_zip_range_bytes": 280340939,
+      "class_counts": {
+        "barley": 957,
+        "corn": 5101,
+        "nuts": 2,
+        "orchards": 81,
+        "permanent meadows": 4310,
+        "rapeseed": 548,
+        "temporary meadows": 6259,
+        "wheat": 2742
+      }
+    },
+    {
+      "year": 2018,
+      "region": "frh01",
+      "parcels": 20000,
+      "valid_acquisitions": 1038235,
+      "sampled_zip_blocks": 344,
+      "downloaded_zip_range_bytes": 403326254,
+      "class_counts": {
+        "barley": 1252,
+        "corn": 4912,
+        "nuts": 2,
+        "orchards": 106,
+        "permanent meadows": 6378,
+        "rapeseed": 654,
+        "sunflower": 1,
+        "temporary meadows": 3510,
+        "wheat": 3185
+      }
+    },
+    {
+      "year": 2018,
+      "region": "frh04",
+      "parcels": 20000,
+      "valid_acquisitions": 981735,
+      "sampled_zip_blocks": 325,
+      "downloaded_zip_range_bytes": 380980805,
+      "class_counts": {
+        "barley": 802,
+        "corn": 4895,
+        "nuts": 2,
+        "orchards": 81,
+        "permanent meadows": 6744,
+        "rapeseed": 587,
+        "sunflower": 4,
+        "temporary meadows": 4184,
+        "wheat": 2701
+      }
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+cutoff_month,split,model,crop,precision,recall,f1-score,support
+3,validation,Majority,barley,0.0,0.0,0.0,857.0
+3,validation,Majority,corn,0.0,0.0,0.0,5032.0
+3,validation,Majority,nuts,0.0,0.0,0.0,1.0
+3,validation,Majority,orchards,0.0,0.0,0.0,153.0
+3,validation,Majority,permanent meadows,0.0,0.0,0.0,3963.0
+3,validation,Majority,rapeseed,0.0,0.0,0.0,420.0
+3,validation,Majority,sunflower,0.0,0.0,0.0,1.0
+3,validation,Majority,temporary meadows,0.31726047434959775,0.957282471626734,0.4765753747155301,6344.0
+3,validation,Majority,wheat,0.0,0.0,0.0,3229.0
+3,validation,Random forest,barley,0.18494897959183673,0.1691948658109685,0.17672151127361366,857.0
+3,validation,Random forest,corn,0.6282089111832398,0.42309220985691576,0.5056406602541266,5032.0
+3,validation,Random forest,nuts,0.0,0.0,0.0,1.0
+3,validation,Random forest,orchards,0.15384615384615385,0.013071895424836602,0.024096385542168676,153.0
+3,validation,Random forest,permanent meadows,0.375751503006012,0.47312641937925815,0.4188540154138278,3963.0
+3,validation,Random forest,rapeseed,0.4588235294117647,0.4642857142857143,0.46153846153846156,420.0
+3,validation,Random forest,sunflower,0.0,0.0,0.0,1.0
+3,validation,Random forest,temporary meadows,0.5089098532494759,0.45917402269861285,0.4827643354325489,6344.0
+3,validation,Random forest,wheat,0.48965155881582395,0.5788169711985135,0.5305137666761283,3229.0
+3,geographic_2017,Majority,barley,0.0,0.0,0.0,957.0
+3,geographic_2017,Majority,corn,0.0,0.0,0.0,5101.0
+3,geographic_2017,Majority,nuts,0.0,0.0,0.0,2.0
+3,geographic_2017,Majority,orchards,0.0,0.0,0.0,81.0
+3,geographic_2017,Majority,permanent meadows,0.0,0.0,0.0,4310.0
+3,geographic_2017,Majority,rapeseed,0.0,0.0,0.0,548.0
+3,geographic_2017,Majority,sunflower,0.0,0.0,0.0,0.0
+3,geographic_2017,Majority,temporary meadows,0.31716607414931436,0.798210576769452,0.45395484076143744,6259.0
+3,geographic_2017,Majority,wheat,0.0,0.0,0.0,2742.0
+3,geographic_2017,Random forest,barley,0.1370309951060359,0.0877742946708464,0.1070063694267516,957.0
+3,geographic_2017,Random forest,corn,0.5002985074626866,0.3285630268574789,0.39663945095255,5101.0
+3,geographic_2017,Random forest,nuts,0.0,0.0,0.0,2.0
+3,geographic_2017,Random forest,orchards,0.047619047619047616,0.012345679012345678,0.0196078431372549,81.0
+3,geographic_2017,Random forest,permanent meadows,0.40393258426966294,0.3336426914153132,0.36543837357052095,4310.0
+3,geographic_2017,Random forest,rapeseed,0.27113702623906705,0.33941605839416056,0.3014586709886548,548.0
+3,geographic_2017,Random forest,sunflower,0.0,0.0,0.0,0.0
+3,geographic_2017,Random forest,temporary meadows,0.4854987031360528,0.32896628854449594,0.3921904761904762,6259.0
+3,geographic_2017,Random forest,wheat,0.31057604388905824,0.3716265499635303,0.33836958326415406,2742.0
+3,temporal_2018,Majority,barley,0.0,0.0,0.0,1252.0
+3,temporal_2018,Majority,corn,0.0,0.0,0.0,4912.0
+3,temporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+3,temporal_2018,Majority,orchards,0.0,0.0,0.0,106.0
+3,temporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6378.0
+3,temporal_2018,Majority,rapeseed,0.0,0.0,0.0,654.0
+3,temporal_2018,Majority,sunflower,0.0,0.0,0.0,1.0
+3,temporal_2018,Majority,temporary meadows,0.1755,1.0,0.29859634198213525,3510.0
+3,temporal_2018,Majority,wheat,0.0,0.0,0.0,3185.0
+3,temporal_2018,Random forest,barley,0.2014388489208633,0.24600638977635783,0.22150305645451276,1252.0
+3,temporal_2018,Random forest,corn,0.3325390773922989,0.7103013029315961,0.45299922098156326,4912.0
+3,temporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+3,temporal_2018,Random forest,orchards,0.0,0.0,0.0,106.0
+3,temporal_2018,Random forest,permanent meadows,0.5351770984958758,0.17293822514894952,0.26140537978433465,6378.0
+3,temporal_2018,Random forest,rapeseed,0.3693379790940767,0.1620795107033639,0.2252922422954304,654.0
+3,temporal_2018,Random forest,sunflower,0.0,0.0,0.0,1.0
+3,temporal_2018,Random forest,temporary meadows,0.2860525692635567,0.34415954415954414,0.31242725979568087,3510.0
+3,temporal_2018,Random forest,wheat,0.5482954545454546,0.2423861852433281,0.33616372741127803,3185.0
+3,spatiotemporal_2018,Majority,barley,0.0,0.0,0.0,802.0
+3,spatiotemporal_2018,Majority,corn,0.0,0.0,0.0,4895.0
+3,spatiotemporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+3,spatiotemporal_2018,Majority,orchards,0.0,0.0,0.0,81.0
+3,spatiotemporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6744.0
+3,spatiotemporal_2018,Majority,rapeseed,0.0,0.0,0.0,587.0
+3,spatiotemporal_2018,Majority,sunflower,0.0,0.0,0.0,4.0
+3,spatiotemporal_2018,Majority,temporary meadows,0.2092,1.0,0.34601389348329475,4184.0
+3,spatiotemporal_2018,Majority,wheat,0.0,0.0,0.0,2701.0
+3,spatiotemporal_2018,Random forest,barley,0.14409937888198757,0.14463840399002495,0.14436838830118232,802.0
+3,spatiotemporal_2018,Random forest,corn,0.37489629015052744,0.6461695607763024,0.4744974497449745,4895.0
+3,spatiotemporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+3,spatiotemporal_2018,Random forest,orchards,0.0,0.0,0.0,81.0
+3,spatiotemporal_2018,Random forest,permanent meadows,0.5326786318997629,0.2332443653618031,0.32443023615551203,6744.0
+3,spatiotemporal_2018,Random forest,rapeseed,0.35377358490566035,0.12776831345826234,0.18773466833541927,587.0
+3,spatiotemporal_2018,Random forest,sunflower,0.0,0.0,0.0,4.0
+3,spatiotemporal_2018,Random forest,temporary meadows,0.3122124944353762,0.502868068833652,0.3852421495926028,4184.0
+3,spatiotemporal_2018,Random forest,wheat,0.5838218053927315,0.1843761569788967,0.28024760832864376,2701.0
+5,validation,Majority,barley,0.0,0.0,0.0,857.0
+5,validation,Majority,corn,0.0,0.0,0.0,5032.0
+5,validation,Majority,nuts,0.0,0.0,0.0,1.0
+5,validation,Majority,orchards,0.0,0.0,0.0,153.0
+5,validation,Majority,permanent meadows,0.0,0.0,0.0,3963.0
+5,validation,Majority,rapeseed,0.0,0.0,0.0,420.0
+5,validation,Majority,sunflower,0.0,0.0,0.0,1.0
+5,validation,Majority,temporary meadows,0.3173086543271636,0.9998423707440101,0.48173463962937646,6344.0
+5,validation,Majority,wheat,0.0,0.0,0.0,3229.0
+5,validation,Random forest,barley,0.2819025522041763,0.5670945157526255,0.37659821774506,857.0
+5,validation,Random forest,corn,0.8943927085397265,0.8970588235294118,0.8957237821212422,5032.0
+5,validation,Random forest,nuts,0.0,0.0,0.0,1.0
+5,validation,Random forest,orchards,0.0,0.0,0.0,153.0
+5,validation,Random forest,permanent meadows,0.4523737526459026,0.3774917991420641,0.41155433287482807,3963.0
+5,validation,Random forest,rapeseed,0.7030927835051546,0.8119047619047619,0.7535911602209945,420.0
+5,validation,Random forest,sunflower,0.0,0.0,0.0,1.0
+5,validation,Random forest,temporary meadows,0.6102499209111041,0.6081336696090794,0.6091899573661772,6344.0
+5,validation,Random forest,wheat,0.764114211550941,0.7293279653143389,0.7463159562668357,3229.0
+5,geographic_2017,Majority,barley,0.0,0.0,0.0,957.0
+5,geographic_2017,Majority,corn,0.0,0.0,0.0,5101.0
+5,geographic_2017,Majority,nuts,0.0,0.0,0.0,2.0
+5,geographic_2017,Majority,orchards,0.0,0.0,0.0,81.0
+5,geographic_2017,Majority,permanent meadows,0.0,0.0,0.0,4310.0
+5,geographic_2017,Majority,rapeseed,0.0,0.0,0.0,548.0
+5,geographic_2017,Majority,sunflower,0.0,0.0,0.0,0.0
+5,geographic_2017,Majority,temporary meadows,0.31293129312931295,0.999840230068701,0.476672887230072,6259.0
+5,geographic_2017,Majority,wheat,0.0,0.0,0.0,2742.0
+5,geographic_2017,Random forest,barley,0.42090656799259946,0.4754440961337513,0.4465161923454367,957.0
+5,geographic_2017,Random forest,corn,0.9005905511811023,0.8968829641246814,0.8987329338964738,5101.0
+5,geographic_2017,Random forest,nuts,0.0,0.0,0.0,2.0
+5,geographic_2017,Random forest,orchards,0.02040816326530612,0.012345679012345678,0.015384615384615385,81.0
+5,geographic_2017,Random forest,permanent meadows,0.4923959827833572,0.39814385150812065,0.4402822322001283,4310.0
+5,geographic_2017,Random forest,rapeseed,0.8074866310160428,0.8266423357664233,0.8169522091974752,548.0
+5,geographic_2017,Random forest,sunflower,0.0,0.0,0.0,0.0
+5,geographic_2017,Random forest,temporary meadows,0.5877179205277211,0.5978590829205943,0.5927451290986853,6259.0
+5,geographic_2017,Random forest,wheat,0.6755555555555556,0.8315098468271335,0.7454634624816087,2742.0
+5,temporal_2018,Majority,barley,0.0,0.0,0.0,1252.0
+5,temporal_2018,Majority,corn,0.0,0.0,0.0,4912.0
+5,temporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+5,temporal_2018,Majority,orchards,0.0,0.0,0.0,106.0
+5,temporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6378.0
+5,temporal_2018,Majority,rapeseed,0.0,0.0,0.0,654.0
+5,temporal_2018,Majority,sunflower,0.0,0.0,0.0,1.0
+5,temporal_2018,Majority,temporary meadows,0.1755,1.0,0.29859634198213525,3510.0
+5,temporal_2018,Majority,wheat,0.0,0.0,0.0,3185.0
+5,temporal_2018,Random forest,barley,0.39342948717948717,0.39217252396166136,0.3928,1252.0
+5,temporal_2018,Random forest,corn,0.8824216468756083,0.9228420195439739,0.902179321325505,4912.0
+5,temporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+5,temporal_2018,Random forest,orchards,0.0,0.0,0.0,106.0
+5,temporal_2018,Random forest,permanent meadows,0.6818658280922432,0.4079648792724992,0.510496370413969,6378.0
+5,temporal_2018,Random forest,rapeseed,0.8971119133574007,0.7599388379204893,0.8228476821192053,654.0
+5,temporal_2018,Random forest,sunflower,0.0,0.0,0.0,1.0
+5,temporal_2018,Random forest,temporary meadows,0.3823189840013195,0.6603988603988604,0.4842787005118563,3510.0
+5,temporal_2018,Random forest,wheat,0.7935260842237586,0.792778649921507,0.7931521909847652,3185.0
+5,spatiotemporal_2018,Majority,barley,0.0,0.0,0.0,802.0
+5,spatiotemporal_2018,Majority,corn,0.0,0.0,0.0,4895.0
+5,spatiotemporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+5,spatiotemporal_2018,Majority,orchards,0.0,0.0,0.0,81.0
+5,spatiotemporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6744.0
+5,spatiotemporal_2018,Majority,rapeseed,0.0,0.0,0.0,587.0
+5,spatiotemporal_2018,Majority,sunflower,0.0,0.0,0.0,4.0
+5,spatiotemporal_2018,Majority,temporary meadows,0.2092,1.0,0.34601389348329475,4184.0
+5,spatiotemporal_2018,Majority,wheat,0.0,0.0,0.0,2701.0
+5,spatiotemporal_2018,Random forest,barley,0.29261083743842364,0.37032418952618457,0.32691249312052834,802.0
+5,spatiotemporal_2018,Random forest,corn,0.9049105285060342,0.8884576098059244,0.8966085970518504,4895.0
+5,spatiotemporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+5,spatiotemporal_2018,Random forest,orchards,0.0,0.0,0.0,81.0
+5,spatiotemporal_2018,Random forest,permanent meadows,0.6873214678092727,0.4638196915776987,0.5538733953076582,6744.0
+5,spatiotemporal_2018,Random forest,rapeseed,0.9132149901380671,0.7887563884156729,0.8464351005484461,587.0
+5,spatiotemporal_2018,Random forest,sunflower,0.0,0.0,0.0,4.0
+5,spatiotemporal_2018,Random forest,temporary meadows,0.43864272772195684,0.636472275334608,0.5193564115065822,4184.0
+5,spatiotemporal_2018,Random forest,wheat,0.7462295081967213,0.8426508700481303,0.7915145192140497,2701.0
+7,validation,Majority,barley,0.0,0.0,0.0,857.0
+7,validation,Majority,corn,0.0,0.0,0.0,5032.0
+7,validation,Majority,nuts,0.0,0.0,0.0,1.0
+7,validation,Majority,orchards,0.0,0.0,0.0,153.0
+7,validation,Majority,permanent meadows,0.0,0.0,0.0,3963.0
+7,validation,Majority,rapeseed,0.0,0.0,0.0,420.0
+7,validation,Majority,sunflower,0.0,0.0,0.0,1.0
+7,validation,Majority,temporary meadows,0.3172,1.0,0.4816276951108412,6344.0
+7,validation,Majority,wheat,0.0,0.0,0.0,3229.0
+7,validation,Random forest,barley,0.2728110599078341,0.690781796966161,0.3911463495209779,857.0
+7,validation,Random forest,corn,0.9149393820883849,0.9298489666136724,0.9223339246993889,5032.0
+7,validation,Random forest,nuts,0.0,0.0,0.0,1.0
+7,validation,Random forest,orchards,1.0,0.006535947712418301,0.012987012987012988,153.0
+7,validation,Random forest,permanent meadows,0.4788303381053914,0.39666919000757,0.4338945625172509,3963.0
+7,validation,Random forest,rapeseed,0.8494318181818182,0.7119047619047619,0.7746113989637305,420.0
+7,validation,Random forest,sunflower,0.0,0.0,0.0,1.0
+7,validation,Random forest,temporary meadows,0.6373221757322176,0.6002522068095839,0.6182319993505966,6344.0
+7,validation,Random forest,wheat,0.7426731078904992,0.7141529885413441,0.7281338806441428,3229.0
+7,geographic_2017,Majority,barley,0.0,0.0,0.0,957.0
+7,geographic_2017,Majority,corn,0.0,0.0,0.0,5101.0
+7,geographic_2017,Majority,nuts,0.0,0.0,0.0,2.0
+7,geographic_2017,Majority,orchards,0.0,0.0,0.0,81.0
+7,geographic_2017,Majority,permanent meadows,0.0,0.0,0.0,4310.0
+7,geographic_2017,Majority,rapeseed,0.0,0.0,0.0,548.0
+7,geographic_2017,Majority,sunflower,0.0,0.0,0.0,0.0
+7,geographic_2017,Majority,temporary meadows,0.31293129312931295,0.999840230068701,0.476672887230072,6259.0
+7,geographic_2017,Majority,wheat,0.0,0.0,0.0,2742.0
+7,geographic_2017,Random forest,barley,0.33747300215982723,0.6530825496342738,0.44499822000711997,957.0
+7,geographic_2017,Random forest,corn,0.9287692916501781,0.9202117231915311,0.9244707040866568,5101.0
+7,geographic_2017,Random forest,nuts,0.0,0.0,0.0,2.0
+7,geographic_2017,Random forest,orchards,0.0,0.0,0.0,81.0
+7,geographic_2017,Random forest,permanent meadows,0.5495356037151703,0.3294663573085847,0.4119524223962866,4310.0
+7,geographic_2017,Random forest,rapeseed,0.7343173431734318,0.7262773722627737,0.7302752293577982,548.0
+7,geographic_2017,Random forest,sunflower,0.0,0.0,0.0,0.0
+7,geographic_2017,Random forest,temporary meadows,0.6043177058160142,0.5992970123022847,0.6017968875340928,6259.0
+7,geographic_2017,Random forest,wheat,0.6009577015163607,0.8238512035010941,0.6949700046146746,2742.0
+7,temporal_2018,Majority,barley,0.0,0.0,0.0,1252.0
+7,temporal_2018,Majority,corn,0.0,0.0,0.0,4912.0
+7,temporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+7,temporal_2018,Majority,orchards,0.0,0.0,0.0,106.0
+7,temporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6378.0
+7,temporal_2018,Majority,rapeseed,0.0,0.0,0.0,654.0
+7,temporal_2018,Majority,sunflower,0.0,0.0,0.0,1.0
+7,temporal_2018,Majority,temporary meadows,0.1755,1.0,0.29859634198213525,3510.0
+7,temporal_2018,Majority,wheat,0.0,0.0,0.0,3185.0
+7,temporal_2018,Random forest,barley,0.5075757575757576,0.6956869009584664,0.5869272237196765,1252.0
+7,temporal_2018,Random forest,corn,0.9000198767640628,0.9218241042345277,0.9107915116162124,4912.0
+7,temporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+7,temporal_2018,Random forest,orchards,0.0,0.0,0.0,106.0
+7,temporal_2018,Random forest,permanent meadows,0.7067642956764296,0.31781122608968326,0.43845987454034174,6378.0
+7,temporal_2018,Random forest,rapeseed,0.7317829457364341,0.7217125382262997,0.7267128560431101,654.0
+7,temporal_2018,Random forest,sunflower,0.0,0.0,0.0,1.0
+7,temporal_2018,Random forest,temporary meadows,0.3591893780573026,0.7321937321937322,0.48195030473511485,3510.0
+7,temporal_2018,Random forest,wheat,0.8796905222437137,0.7139717425431711,0.788214904679376,3185.0
+7,spatiotemporal_2018,Majority,barley,0.0,0.0,0.0,802.0
+7,spatiotemporal_2018,Majority,corn,0.0,0.0,0.0,4895.0
+7,spatiotemporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+7,spatiotemporal_2018,Majority,orchards,0.0,0.0,0.0,81.0
+7,spatiotemporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6744.0
+7,spatiotemporal_2018,Majority,rapeseed,0.0,0.0,0.0,587.0
+7,spatiotemporal_2018,Majority,sunflower,0.0,0.0,0.0,4.0
+7,spatiotemporal_2018,Majority,temporary meadows,0.2092,1.0,0.34601389348329475,4184.0
+7,spatiotemporal_2018,Majority,wheat,0.0,0.0,0.0,2701.0
+7,spatiotemporal_2018,Random forest,barley,0.36146907216494845,0.699501246882793,0.4766355140186916,802.0
+7,spatiotemporal_2018,Random forest,corn,0.8999796706647692,0.9043922369765066,0.9021805583859792,4895.0
+7,spatiotemporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+7,spatiotemporal_2018,Random forest,orchards,0.0,0.0,0.0,81.0
+7,spatiotemporal_2018,Random forest,permanent meadows,0.7057670772676372,0.3738137603795967,0.4887553315238464,6744.0
+7,spatiotemporal_2018,Random forest,rapeseed,0.8,0.7563884156729132,0.7775831873905429,587.0
+7,spatiotemporal_2018,Random forest,sunflower,0.0,0.0,0.0,4.0
+7,spatiotemporal_2018,Random forest,temporary meadows,0.41133405639913234,0.7251434034416826,0.5249134948096886,4184.0
+7,spatiotemporal_2018,Random forest,wheat,0.8790720631786771,0.6593854128100703,0.7535434736619421,2701.0
+9,validation,Majority,barley,0.0,0.0,0.0,857.0
+9,validation,Majority,corn,0.0,0.0,0.0,5032.0
+9,validation,Majority,nuts,0.0,0.0,0.0,1.0
+9,validation,Majority,orchards,0.0,0.0,0.0,153.0
+9,validation,Majority,permanent meadows,0.0,0.0,0.0,3963.0
+9,validation,Majority,rapeseed,0.0,0.0,0.0,420.0
+9,validation,Majority,sunflower,0.0,0.0,0.0,1.0
+9,validation,Majority,temporary meadows,0.3172,1.0,0.4816276951108412,6344.0
+9,validation,Majority,wheat,0.0,0.0,0.0,3229.0
+9,validation,Random forest,barley,0.26461038961038963,0.5705950991831972,0.3615526802218115,857.0
+9,validation,Random forest,corn,0.8646913580246913,0.6959459459459459,0.7711957718564193,5032.0
+9,validation,Random forest,nuts,0.0,0.0,0.0,1.0
+9,validation,Random forest,orchards,0.0,0.0,0.0,153.0
+9,validation,Random forest,permanent meadows,0.47917383820998277,0.35124905374716126,0.40535818287711123,3963.0
+9,validation,Random forest,rapeseed,0.7476415094339622,0.7547619047619047,0.7511848341232228,420.0
+9,validation,Random forest,sunflower,0.0,0.0,0.0,1.0
+9,validation,Random forest,temporary meadows,0.5889976958525346,0.644703656998739,0.615593016255268,6344.0
+9,validation,Random forest,wheat,0.6103421258814312,0.7237534840507898,0.6622272598469822,3229.0
+9,geographic_2017,Majority,barley,0.0,0.0,0.0,957.0
+9,geographic_2017,Majority,corn,0.0,0.0,0.0,5101.0
+9,geographic_2017,Majority,nuts,0.0,0.0,0.0,2.0
+9,geographic_2017,Majority,orchards,0.0,0.0,0.0,81.0
+9,geographic_2017,Majority,permanent meadows,0.0,0.0,0.0,4310.0
+9,geographic_2017,Majority,rapeseed,0.0,0.0,0.0,548.0
+9,geographic_2017,Majority,sunflower,0.0,0.0,0.0,0.0
+9,geographic_2017,Majority,temporary meadows,0.31293129312931295,0.999840230068701,0.476672887230072,6259.0
+9,geographic_2017,Majority,wheat,0.0,0.0,0.0,2742.0
+9,geographic_2017,Random forest,barley,0.3758741258741259,0.44932079414838033,0.40932889100428366,957.0
+9,geographic_2017,Random forest,corn,0.9093198992443325,0.7077043716918251,0.7959431154227758,5101.0
+9,geographic_2017,Random forest,nuts,0.0,0.0,0.0,2.0
+9,geographic_2017,Random forest,orchards,0.0,0.0,0.0,81.0
+9,geographic_2017,Random forest,permanent meadows,0.5290492957746479,0.27888631090487237,0.3652385293223944,4310.0
+9,geographic_2017,Random forest,rapeseed,0.6995153473344103,0.7901459854014599,0.7420736932305055,548.0
+9,geographic_2017,Random forest,sunflower,0.0,0.0,0.0,0.0
+9,geographic_2017,Random forest,temporary meadows,0.5657018616659872,0.6651222239974437,0.6113966808635629,6259.0
+9,geographic_2017,Random forest,wheat,0.5229872652708828,0.8836615609044494,0.6570847457627119,2742.0
+9,temporal_2018,Majority,barley,0.0,0.0,0.0,1252.0
+9,temporal_2018,Majority,corn,0.0,0.0,0.0,4912.0
+9,temporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+9,temporal_2018,Majority,orchards,0.0,0.0,0.0,106.0
+9,temporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6378.0
+9,temporal_2018,Majority,rapeseed,0.0,0.0,0.0,654.0
+9,temporal_2018,Majority,sunflower,0.0,0.0,0.0,1.0
+9,temporal_2018,Majority,temporary meadows,0.1755,1.0,0.29859634198213525,3510.0
+9,temporal_2018,Majority,wheat,0.0,0.0,0.0,3185.0
+9,temporal_2018,Random forest,barley,0.46187363834422657,0.33865814696485624,0.39078341013824885,1252.0
+9,temporal_2018,Random forest,corn,0.9250430786904078,0.6557410423452769,0.767452942578032,4912.0
+9,temporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+9,temporal_2018,Random forest,orchards,0.0,0.0,0.0,106.0
+9,temporal_2018,Random forest,permanent meadows,0.7126288659793815,0.17340859203512074,0.2789407313997478,6378.0
+9,temporal_2018,Random forest,rapeseed,0.6041412911084044,0.7584097859327217,0.672542372881356,654.0
+9,temporal_2018,Random forest,sunflower,0.0,0.0,0.0,1.0
+9,temporal_2018,Random forest,temporary meadows,0.3273724368144969,0.7823361823361823,0.46159018322407125,3510.0
+9,temporal_2018,Random forest,wheat,0.5879313907832197,0.8932496075353218,0.709122632103689,3185.0
+9,spatiotemporal_2018,Majority,barley,0.0,0.0,0.0,802.0
+9,spatiotemporal_2018,Majority,corn,0.0,0.0,0.0,4895.0
+9,spatiotemporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+9,spatiotemporal_2018,Majority,orchards,0.0,0.0,0.0,81.0
+9,spatiotemporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6744.0
+9,spatiotemporal_2018,Majority,rapeseed,0.0,0.0,0.0,587.0
+9,spatiotemporal_2018,Majority,sunflower,0.0,0.0,0.0,4.0
+9,spatiotemporal_2018,Majority,temporary meadows,0.2092,1.0,0.34601389348329475,4184.0
+9,spatiotemporal_2018,Majority,wheat,0.0,0.0,0.0,2701.0
+9,spatiotemporal_2018,Random forest,barley,0.3516483516483517,0.3192019950124688,0.33464052287581697,802.0
+9,spatiotemporal_2018,Random forest,corn,0.9064055758380352,0.5579162410623085,0.6906929691451694,4895.0
+9,spatiotemporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+9,spatiotemporal_2018,Random forest,orchards,0.0,0.0,0.0,81.0
+9,spatiotemporal_2018,Random forest,permanent meadows,0.7539877300613497,0.18223606168446027,0.29352758538332935,6744.0
+9,spatiotemporal_2018,Random forest,rapeseed,0.7360248447204969,0.807495741056218,0.7701056051990252,587.0
+9,spatiotemporal_2018,Random forest,sunflower,0.0,0.0,0.0,4.0
+9,spatiotemporal_2018,Random forest,temporary meadows,0.3453798335264988,0.7834608030592735,0.47941499085923217,4184.0
+9,spatiotemporal_2018,Random forest,wheat,0.5253671562082777,0.8741206960385043,0.6562890896455872,2701.0
+12,validation,Majority,barley,0.0,0.0,0.0,857.0
+12,validation,Majority,corn,0.0,0.0,0.0,5032.0
+12,validation,Majority,nuts,0.0,0.0,0.0,1.0
+12,validation,Majority,orchards,0.0,0.0,0.0,153.0
+12,validation,Majority,permanent meadows,0.0,0.0,0.0,3963.0
+12,validation,Majority,rapeseed,0.0,0.0,0.0,420.0
+12,validation,Majority,sunflower,0.0,0.0,0.0,1.0
+12,validation,Majority,temporary meadows,0.3172,1.0,0.4816276951108412,6344.0
+12,validation,Majority,wheat,0.0,0.0,0.0,3229.0
+12,validation,Random forest,barley,0.2656364974245769,0.42123687281213534,0.32581227436823107,857.0
+12,validation,Random forest,corn,0.8045652173913044,0.7354928457869634,0.7684800664451827,5032.0
+12,validation,Random forest,nuts,0.0,0.0,0.0,1.0
+12,validation,Random forest,orchards,0.0,0.0,0.0,153.0
+12,validation,Random forest,permanent meadows,0.4581089168162777,0.38632349230381025,0.4191649555099247,3963.0
+12,validation,Random forest,rapeseed,0.7820823244552058,0.7690476190476191,0.7755102040816326,420.0
+12,validation,Random forest,sunflower,0.0,0.0,0.0,1.0
+12,validation,Random forest,temporary meadows,0.5975515264218193,0.6078184110970997,0.6026412440415723,6344.0
+12,validation,Random forest,wheat,0.5922254109052961,0.7030040260142459,0.6428773718493345,3229.0
+12,geographic_2017,Majority,barley,0.0,0.0,0.0,957.0
+12,geographic_2017,Majority,corn,0.0,0.0,0.0,5101.0
+12,geographic_2017,Majority,nuts,0.0,0.0,0.0,2.0
+12,geographic_2017,Majority,orchards,0.0,0.0,0.0,81.0
+12,geographic_2017,Majority,permanent meadows,0.0,0.0,0.0,4310.0
+12,geographic_2017,Majority,rapeseed,0.0,0.0,0.0,548.0
+12,geographic_2017,Majority,sunflower,0.0,0.0,0.0,0.0
+12,geographic_2017,Majority,temporary meadows,0.31293129312931295,0.999840230068701,0.476672887230072,6259.0
+12,geographic_2017,Majority,wheat,0.0,0.0,0.0,2742.0
+12,geographic_2017,Random forest,barley,0.38579387186629527,0.2894461859979101,0.3307462686567164,957.0
+12,geographic_2017,Random forest,corn,0.8583535108958837,0.6949617722015291,0.7680641317300401,5101.0
+12,geographic_2017,Random forest,nuts,0.0,0.0,0.0,2.0
+12,geographic_2017,Random forest,orchards,0.0,0.0,0.0,81.0
+12,geographic_2017,Random forest,permanent meadows,0.5126312801589554,0.41902552204176335,0.46112600536193027,4310.0
+12,geographic_2017,Random forest,rapeseed,0.6646706586826348,0.8102189781021898,0.7302631578947368,548.0
+12,geographic_2017,Random forest,sunflower,0.0,0.0,0.0,0.0
+12,geographic_2017,Random forest,temporary meadows,0.5692415730337078,0.6475475315545615,0.6058748785409971,6259.0
+12,geographic_2017,Random forest,wheat,0.5149778588174003,0.7210065645514223,0.6008205439902751,2742.0
+12,temporal_2018,Majority,barley,0.0,0.0,0.0,1252.0
+12,temporal_2018,Majority,corn,0.0,0.0,0.0,4912.0
+12,temporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+12,temporal_2018,Majority,orchards,0.0,0.0,0.0,106.0
+12,temporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6378.0
+12,temporal_2018,Majority,rapeseed,0.0,0.0,0.0,654.0
+12,temporal_2018,Majority,sunflower,0.0,0.0,0.0,1.0
+12,temporal_2018,Majority,temporary meadows,0.1755,1.0,0.29859634198213525,3510.0
+12,temporal_2018,Majority,wheat,0.0,0.0,0.0,3185.0
+12,temporal_2018,Random forest,barley,0.35734331150608045,0.305111821086262,0.3291684618698837,1252.0
+12,temporal_2018,Random forest,corn,0.7337455499344201,0.7972312703583062,0.7641721143526198,4912.0
+12,temporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+12,temporal_2018,Random forest,orchards,0.0,0.0,0.0,106.0
+12,temporal_2018,Random forest,permanent meadows,0.7413533834586467,0.23189087488240828,0.35327839484055895,6378.0
+12,temporal_2018,Random forest,rapeseed,0.47470489038785835,0.8608562691131498,0.6119565217391304,654.0
+12,temporal_2018,Random forest,sunflower,0.0,0.0,0.0,1.0
+12,temporal_2018,Random forest,temporary meadows,0.35832959137853615,0.6820512820512821,0.4698263173388284,3510.0
+12,temporal_2018,Random forest,wheat,0.5853658536585366,0.6857142857142857,0.631578947368421,3185.0
+12,spatiotemporal_2018,Majority,barley,0.0,0.0,0.0,802.0
+12,spatiotemporal_2018,Majority,corn,0.0,0.0,0.0,4895.0
+12,spatiotemporal_2018,Majority,nuts,0.0,0.0,0.0,2.0
+12,spatiotemporal_2018,Majority,orchards,0.0,0.0,0.0,81.0
+12,spatiotemporal_2018,Majority,permanent meadows,0.0,0.0,0.0,6744.0
+12,spatiotemporal_2018,Majority,rapeseed,0.0,0.0,0.0,587.0
+12,spatiotemporal_2018,Majority,sunflower,0.0,0.0,0.0,4.0
+12,spatiotemporal_2018,Majority,temporary meadows,0.2092,1.0,0.34601389348329475,4184.0
+12,spatiotemporal_2018,Majority,wheat,0.0,0.0,0.0,2701.0
+12,spatiotemporal_2018,Random forest,barley,0.3663157894736842,0.2169576059850374,0.2725137039937353,802.0
+12,spatiotemporal_2018,Random forest,corn,0.7199858757062146,0.8330949948927477,0.7724216308362535,4895.0
+12,spatiotemporal_2018,Random forest,nuts,0.0,0.0,0.0,2.0
+12,spatiotemporal_2018,Random forest,orchards,0.0,0.0,0.0,81.0
+12,spatiotemporal_2018,Random forest,permanent meadows,0.7579787234042553,0.25355871886120995,0.38,6744.0
+12,spatiotemporal_2018,Random forest,rapeseed,0.4118116520351157,0.879045996592845,0.5608695652173913,587.0
+12,spatiotemporal_2018,Random forest,sunflower,0.0,0.0,0.0,4.0
+12,spatiotemporal_2018,Random forest,temporary meadows,0.3862914862914863,0.6398183556405354,0.481734748965269,4184.0
+12,spatiotemporal_2018,Random forest,wheat,0.5745178258328463,0.7278785634950018,0.6421688714682345,2701.0

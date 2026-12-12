@@ -1,0 +1,61 @@
+{
+  "splits": {
+    "training": [
+      [
+        2017,
+        "frh01"
+      ],
+      [
+        2017,
+        "frh02"
+      ]
+    ],
+    "validation": [
+      [
+        2017,
+        "frh03"
+      ]
+    ],
+    "geographic_2017": [
+      [
+        2017,
+        "frh04"
+      ]
+    ],
+    "temporal_2018": [
+      [
+        2018,
+        "frh01"
+      ]
+    ],
+    "spatiotemporal_2018": [
+      [
+        2018,
+        "frh04"
+      ]
+    ]
+  },
+  "parcel_years": 120000,
+  "split_counts": {
+    "training": 40000,
+    "validation": 20000,
+    "geographic_2017": 20000,
+    "temporal_2018": 20000,
+    "spatiotemporal_2018": 20000
+  },
+  "cutoffs": [
+    3,
+    5,
+    7,
+    9,
+    12
+  ],
+  "sample_seed": 42,
+  "model_seed": 42,
+  "trees": 80,
+  "dataset_sha256": "55f764eade604b01521d98b7188015d6a65330d3587d117ace5861c733623578",
+  "training_data_sha256": "d5d990db6d3f29d1fb08c2cd9eedfad71f87f7942fe8e1a067834dea1c785541",
+  "scikit_learn": "1.8.0",
+  "numpy": "2.4.4",
+  "pandas": "3.0.1"
+}
